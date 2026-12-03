@@ -168,7 +168,7 @@ wheels = [
 
 [[package]]
 name = "aiovodafone"
-version = "3.3.12"
+version = "3.3.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -177,9 +177,9 @@ dependencies = [
     { name = "pycryptodome" },
     { name = "segno" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d9/a6/e015db2af4b2aba33f6bab093956771ea68e11d8417fea657b0ede723efd/aiovodafone-3.3.12.tar.gz", hash = "sha256:a03bb3157ea3483756c0918fa98254936733e850baf4dfed2206c2754ceea1f6", size = 50634, upload-time = "2026-11-06T10:29:55.901Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/1b/8f4ca1b3d72a9739bc206f5cfdbe6285052ca84d0abf8a117521dca31508/aiovodafone-3.3.14.tar.gz", hash = "sha256:28ec0d6415e95cda537f141edd84c9dfb56aa47a5c8e362882886dd18acc18c5", size = 51421, upload-time = "2026-11-22T20:52:44.27Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4a/22/dff829bbcd3f967d2c8213fa8d94f0a9b870f34c8551df7b56f2c6b81c2b/aiovodafone-3.3.12-py3-none-any.whl", hash = "sha256:38629f70738ade452e4fef5464bec77e898f6f5ec69bea4e5f1301954fe99c96", size = 34694, upload-time = "2026-11-06T10:29:54.586Z" },
+    { url = "https://files.pythonhosted.org/packages/89/6b/67f18e588e69ec8c16f8fa8d7a15917586cc617887e5ae5c59f312641651/aiovodafone-3.3.14-py3-none-any.whl", hash = "sha256:93190a61501db1261c9e624ffda7d12195d1a8bb01d2c36e7be1eaf090b282d1", size = 34926, upload-time = "2026-11-22T20:52:43.257Z" },
 ]
 
 [[package]]
